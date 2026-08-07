@@ -1,0 +1,15 @@
+[project]
+name = "fraud-detection-using-spark"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.11"
+dependencies = [
+    "pyspark>=3.4.0",
+]
+
+[project.scripts]
+fraud-detection-using-spark = "fraud_detection_using_spark:main"
+
+[build-system]
+requires = ["uv_build>=0.12.0,<0.13.0"]
+build-backend = "uv_build"
